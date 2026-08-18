@@ -1,0 +1,32 @@
+=========================================
+ AI STUDENT PERFORMANCE PREDICTION
+=========================================
+
+Test Case 1
+Study Hours     : 3
+Attendance      : 65%
+Previous Marks  : 55
+Predicted Marks : ~58
+Performance     : Average
+
+-----------------------------------------
+
+Test Case 2
+Study Hours     : 6
+Attendance      : 80%
+Previous Marks  : 70
+Predicted Marks : ~74
+Performance     : Good
+
+-----------------------------------------
+
+Test Case 3
+Study Hours     : 9
+Attendance      : 92%
+Previous Marks  : 85
+Predicted Marks : ~89
+Performance     : Excellent
+
+=========================================
+Simulation Completed Successfully
+=========================================
